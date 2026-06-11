@@ -1,0 +1,4 @@
+interface:
+  display_name: "JS Deobfuscation"
+  short_description: "Deobfuscate and verify obfuscated JavaScript"
+  default_prompt: "Use this skill to safely decode, rewrite, and verify obfuscated JavaScript into readable output."
